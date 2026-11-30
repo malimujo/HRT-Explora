@@ -81,7 +81,7 @@ if (result.mp3) {
       const tvgLogoUrl = 'https://raw.githubusercontent.com/malimujo/HRT-Explora/main/explora.png';
   
   const m3uContent = `#EXTM3U
-#EXTINF:-1 tvg-logo="${tvgLogoUrl}" group-title="Slušaonica",${emisijaInfo}
+#EXTINF:-1 tvg-logo="${tvgLogoUrl}" group-title="SLUŠAONICA",${emisijaInfo}
 ${result.mp3}`;
 
   fs.writeFileSync('explora.m3u', m3uContent);
